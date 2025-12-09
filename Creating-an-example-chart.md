@@ -178,7 +178,7 @@ The attribute `id` has to be unique for each geometry, otherwise you won't be ab
 
 <img src="https://github.com/user-attachments/assets/2016f73e-d8f7-4ab1-b017-6fafbd892a9f" />
 
-Same applies to the FRK sector, but at least there's not much instances to add, only 3.
+Same applies to the FRK sector, but at least there's not much instances to add, only 5.
 
 ***
 
@@ -210,7 +210,24 @@ SELECT * FROM gng WHERE
 
 Custom rule and expression for the EDMM sectors:
 
-<img width="1867" height="1022" alt="image" src="https://github.com/user-attachments/assets/0124ff81-3a5f-4d08-8db1-0873a8eb15f4" />
+<img src="https://github.com/user-attachments/assets/0124ff81-3a5f-4d08-8db1-0873a8eb15f4" />
+
+The chart is almost ready, only finishing touches are left.
+
+<img src="https://github.com/user-attachments/assets/b42c7399-6a22-4730-b4f1-653c022a8c1c" />
+
+Label for the DFA should actually cover multiple sectors. For that is recommended to draw custom callout lines:
+
+1. <img width="304" height="726" alt="image" src="https://github.com/user-attachments/assets/34e07125-1706-4c2f-b0b9-1fd0069a3e2f" />
+2. <img width="953" height="743" alt="image" src="https://github.com/user-attachments/assets/37d24db7-2bd6-4fca-92dc-ecd4f3febe13" />
+3. <img width="531" height="423" alt="image" src="https://github.com/user-attachments/assets/f07ca27f-8e5d-49f1-9e34-522eaa599e81" />
+4. <img width="526" height="798" alt="image" src="https://github.com/user-attachments/assets/b6872197-5311-42ed-add8-75ebf9d0457e" />
+5. <img width="1060" height="835" alt="image" src="https://github.com/user-attachments/assets/b254ffd2-a782-41e6-9072-0c18ed67605a" />
+6. <img width="861" height="781" alt="image" src="https://github.com/user-attachments/assets/3264cf71-3b31-44c9-8bd1-1850db9af74f" />
+
+
+
+
 
 
 
