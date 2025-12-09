@@ -227,11 +227,12 @@ Label for the DFA should actually cover multiple sectors. For that is recommende
 5. <img src="https://github.com/user-attachments/assets/b254ffd2-a782-41e6-9072-0c18ed67605a" />
 6. <img src="https://github.com/user-attachments/assets/3264cf71-3b31-44c9-8bd1-1850db9af74f" />
 
-Don't forget to lock the layers now:
-
-<img src="https://github.com/user-attachments/assets/7e24db06-d0f3-43af-b8fa-ac1c58019654" />
-
 ## Export
+
+**BEFORE EXPORT LOCK ALL THE LAYERS AND ITEMS ON THE LAYOUT**
+
+1. <img src="https://github.com/user-attachments/assets/7e24db06-d0f3-43af-b8fa-ac1c58019654" />
+2. <img src="https://github.com/user-attachments/assets/7b8ad64f-24ab-4187-94e3-c12c735bc994" />
 
 It's recommended to export the results in PNG or PDF. Unfortunately, SVG cannot handle custom fonts and it should be avoided. 300 DPI looks fine on most screens.
 
