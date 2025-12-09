@@ -55,7 +55,7 @@ Now the text and symbol elements won't be scaled when you zoom in. Turn the labe
 
 19. <img width="626" height="259" alt="image" src="https://github.com/user-attachments/assets/a8e964bb-eae8-4455-825d-f32f3d055015" />
 
-The boundaries won't be shown if the lable is not pinned or moved in any way. You can move the labels with the move tool:
+The boundaries won't be shown if the lable is not pinned or moved in any way. You can move the labels (and callout lines) with the move tool:
 
 20. <img width="466" height="155" alt="image" src="https://github.com/user-attachments/assets/9964c09c-4147-49f1-8a98-c37d61bfae21" />
 
@@ -105,6 +105,11 @@ Now you can stack the labels. Please follow the spacing convections:
 - exception: if an adjacent sectors is over the primary sector, leave a tiny bit of space between the line and the border
     - <img width="500" src="https://github.com/user-attachments/assets/71e6488e-1268-47d4-a432-1f1c48e9b882" />
 
+***
+
+The adjacent layers are created with the same principle as the primary ones. Try to put the labels as nice as you can to avoid clutter:
+
+31. <img width="1251" height="861" alt="image" src="https://github.com/user-attachments/assets/9ae6ff47-840d-478d-8016-faf1dde4e50e" />
 
 
 
