@@ -111,6 +111,24 @@ The adjacent layers are created with the same principle as the primary ones. Try
 
 31. <img width="1251" height="861" alt="image" src="https://github.com/user-attachments/assets/9ae6ff47-840d-478d-8016-faf1dde4e50e" />
 
+## Special cases
+
+Unfortunately the structure of the sector DKB doesn't make creation of the chart easier. Some labels has to be duplicated, some completely renamed.
+
+- STG1:
+
+<img src="https://github.com/user-attachments/assets/25973e6c-0ee0-43fa-944f-e3c5dfaaf335" />
+
+- Custom rule and expression for the sector TGO:
+
+<img src="https://github.com/user-attachments/assets/dcb015f8-bd2f-4c93-a884-67aac4520ae1" />
+
+- Custom rule and expression for the sector DFAS5:
+
+<img src="https://github.com/user-attachments/assets/fee578d0-b997-42d2-b9c6-e4323b1bad30" />
+
+
+
 
 
 
