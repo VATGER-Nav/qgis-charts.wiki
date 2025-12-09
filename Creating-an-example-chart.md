@@ -111,6 +111,25 @@ The adjacent layers are created with the same principle as the primary ones. Try
 
 31. <img width="1251" height="861" alt="image" src="https://github.com/user-attachments/assets/9ae6ff47-840d-478d-8016-faf1dde4e50e" />
 
+```sql
+SELECT * FROM gng WHERE
+		name LIKE 'KNG_'
+	OR	name LIKE 'KTG_'
+	OR	name LIKE 'PSA_'
+	OR	name LIKE 'STG_'
+	OR	name LIKE 'LBU_'
+	OR	name = 'DFAS5'
+	OR	name = 'EDMMNDG'
+	OR	name = 'EDMMWLD'
+	OR	name = 'EDMMALB'
+	OR	name IN (
+		'HAB1',
+		'HAB3',
+		'HAB4',
+		'TGO132'
+	)
+```
+
 ***
 
 ## Special cases
@@ -129,33 +148,69 @@ Unfortunately the structure of the sector DKB doesn't make creation of the chart
 
 <img src="https://github.com/user-attachments/assets/fee578d0-b997-42d2-b9c6-e4323b1bad30" />
 
+***
+
 Sector HAB2 is the most tricky one on the chart. It covers simultaneously at least 7 sectors under it, and that's why I had to create a special layer with 7 instances of the same sector, to duplicate it's label 7 times. Unfortunately, a query for such a layer does not look pretty:
 
 ```sql
-WITH hab AS (
+WITH dataset AS (
     SELECT name, level_lower, level_upper, geometry
     FROM gng
     WHERE name = 'HAB2'
 )
 
-SELECT '1' AS id, hab.* FROM hab
+SELECT '1' AS id, dataset.* FROM dataset
 UNION ALL
-SELECT '2' AS id, hab.* FROM hab
+SELECT '2' AS id, dataset.* FROM dataset
 UNION ALL
-SELECT '3' AS id, hab.* FROM hab
+SELECT '3' AS id, dataset.* FROM dataset
 UNION ALL
-SELECT '4' AS id, hab.* FROM hab
+SELECT '4' AS id, dataset.* FROM dataset
 UNION ALL
-SELECT '5' AS id, hab.* FROM hab
+SELECT '5' AS id, dataset.* FROM dataset
 UNION ALL
-SELECT '6' AS id, hab.* FROM hab
+SELECT '6' AS id, dataset.* FROM dataset
 UNION ALL
-SELECT '7' AS id, hab.* FROM hab
+SELECT '7' AS id, dataset.* FROM dataset
 ```
 
 The attribute `id` has to be unique for each geometry, otherwise you won't be able to place the individual labels.
 
 <img src="https://github.com/user-attachments/assets/2016f73e-d8f7-4ab1-b017-6fafbd892a9f" />
+
+Same applies to the FRK sector, but at least there's not much instances to add, only 3.
+
+***
+
+All the EDMM sectors have no designators after the name in the database. The sectors over SWA can be combined from GND to FL315.
+
+<img width="1379" height="863" alt="image" src="https://github.com/user-attachments/assets/6e747830-9b67-454c-b1db-00c3aa509fa3" />
+
+For that purpose, I had to modify the query slightly:
+
+```sql
+SELECT * FROM gng WHERE
+		name LIKE 'KNG_'
+	OR	name LIKE 'KTG_'
+	OR	name LIKE 'PSA_'
+	OR	name LIKE 'STG_'
+	OR	name LIKE 'LBU_'
+	OR	name = 'DFAS5'
+	OR	name IN (
+		'HAB1',
+		'HAB3',
+		'HAB4',
+		'TGO132'
+	)
+UNION ALL
+SELECT * FROM gng WHERE
+		name IN ('EDMMNDG', 'EDMMWLD', 'EDMMALB')
+	AND	level_upper = 245
+```
+
+Custom rule and expression for the EDMM sectors:
+
+<img width="1867" height="1022" alt="image" src="https://github.com/user-attachments/assets/0124ff81-3a5f-4d08-8db1-0873a8eb15f4" />
 
 
 
