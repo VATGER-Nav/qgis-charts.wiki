@@ -225,6 +225,16 @@ Label for the DFA should actually cover multiple sectors. For that is recommende
 5. <img width="1060" height="835" alt="image" src="https://github.com/user-attachments/assets/b254ffd2-a782-41e6-9072-0c18ed67605a" />
 6. <img width="861" height="781" alt="image" src="https://github.com/user-attachments/assets/3264cf71-3b31-44c9-8bd1-1850db9af74f" />
 
+## Export
+
+It's recommended to export the results in PNG or PDF. Unfortunately, SVG cannot handle custom fonts and it should be avoided. 300 DPI looks fine on most screens.
+
+1. <img width="533" height="181" alt="image" src="https://github.com/user-attachments/assets/c45bfd64-1ede-49c3-8ac3-6b7379bcc331" />
+2. <img width="567" height="556" alt="image" src="https://github.com/user-attachments/assets/a2131f7c-6840-49cc-84b3-002a149755d4" />
+
+The result:
+
+<img src="https://github.com/user-attachments/assets/f4fb49de-7271-47f6-8544-09d193f079ee" />
 
 
 
