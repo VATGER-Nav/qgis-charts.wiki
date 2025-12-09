@@ -71,9 +71,14 @@ Try to avoid any overlappings with other elements on the map:
 23. <img width="770" height="765" alt="image" src="https://github.com/user-attachments/assets/7e502930-2360-481c-bf09-07e6ae5f750b" />
 24. <img width="964" height="994" alt="image" src="https://github.com/user-attachments/assets/9545d9fc-601d-4e77-a4cb-ee7336e3ed58" />
 
-Two layers side by side don't look pretty, isn't it? That's why the labels are designed to be stacked. In the Layer Styling tab, you can select individual styles for all the elements contained in the layer.
+When creating duplicate sectors, don't forget to make the duplicates invisible! Use the invisible style in the Layer Styling tab:
 
-25. <img width="752" height="532" alt="image" src="https://github.com/user-attachments/assets/d70fc84e-38f5-42b5-846b-6dc2504e87a8" />
+25. <img width="772" height="951" alt="image" src="https://github.com/user-attachments/assets/014044e4-f430-46d0-acec-fff4dbcd06c6" />
+26. <img width="834" height="984" alt="image" src="https://github.com/user-attachments/assets/157eec2d-d449-463b-bbf3-606af20f915f" />
+
+Two labels side by side don't look pretty, isn't it? That's why the labels are designed to be stacked. In the Layer Styling tab, you can select individual styles for all the elements contained in the layer.
+
+27. <img width="752" height="532" alt="image" src="https://github.com/user-attachments/assets/d70fc84e-38f5-42b5-846b-6dc2504e87a8" />
 
 There are multiple label styles provided with QGIS Project:
 
@@ -83,6 +88,29 @@ There are multiple label styles provided with QGIS Project:
 - `adjacent_upperonly` is a variation with only an upper level
 - `adjacent_prim_lower` is a variation for the adjacent sectors located under the primary sectors (more space between level and designator)
 - `adjacent_prim_upper` is a variation for the adjacent sectors located over the primary sectors (more space between level and designator)
+
+28. <img width="752" height="1103" alt="image" src="https://github.com/user-attachments/assets/ae4616dd-8eff-4e02-b659-1b913dc0fe38" />
+
+To apply the style to an individual sectors use filter:
+
+29. <img width="750" height="200" alt="image" src="https://github.com/user-attachments/assets/31a8f4a5-8062-4ded-ade4-746fc234a22c" />
+30. <img width="905" height="695" alt="image" src="https://github.com/user-attachments/assets/44938b86-1d2e-4360-9108-080717f324bd" />
+
+Now you can stack the labels. Please follow the spacing convections:
+- lower border has to touch the line over the level)
+    - <img width="400" src="https://github.com/user-attachments/assets/95214fe5-54fe-424b-9374-e8a3fdd877a5" />
+    - <img width="400" src="https://github.com/user-attachments/assets/0ac3579e-f865-44cf-a580-88e8096ecb39" />
+- the levels have to be centered
+    - <img width="400" src="https://github.com/user-attachments/assets/3b47bf24-40e0-4893-855a-9220a7af7f00" />
+- exception: if an adjacent sectors is over the primary sector, leave a tiny bit of space between the line and the border
+    - <img width="500" src="https://github.com/user-attachments/assets/71e6488e-1268-47d4-a432-1f1c48e9b882" />
+
+
+
+
+
+
+
 
 
 
