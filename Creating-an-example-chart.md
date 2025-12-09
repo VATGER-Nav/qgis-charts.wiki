@@ -111,6 +111,8 @@ The adjacent layers are created with the same principle as the primary ones. Try
 
 31. <img width="1251" height="861" alt="image" src="https://github.com/user-attachments/assets/9ae6ff47-840d-478d-8016-faf1dde4e50e" />
 
+***
+
 ## Special cases
 
 Unfortunately the structure of the sector DKB doesn't make creation of the chart easier. Some labels has to be duplicated, some completely renamed.
@@ -126,6 +128,36 @@ Unfortunately the structure of the sector DKB doesn't make creation of the chart
 - Custom rule and expression for the sector DFAS5:
 
 <img src="https://github.com/user-attachments/assets/fee578d0-b997-42d2-b9c6-e4323b1bad30" />
+
+Sector HAB2 is the most tricky one on the chart. It covers simultaneously at least 7 sectors under it, and that's why I had to create a special layer with 7 instances of the same sector, to duplicate it's label 7 times. Unfortunately, a query for such a layer does not look pretty:
+
+```sql
+WITH hab AS (
+    SELECT name, level_lower, level_upper, geometry
+    FROM gng
+    WHERE name = 'HAB2'
+)
+
+SELECT '1' AS id, hab.* FROM hab
+UNION ALL
+SELECT '2' AS id, hab.* FROM hab
+UNION ALL
+SELECT '3' AS id, hab.* FROM hab
+UNION ALL
+SELECT '4' AS id, hab.* FROM hab
+UNION ALL
+SELECT '5' AS id, hab.* FROM hab
+UNION ALL
+SELECT '6' AS id, hab.* FROM hab
+UNION ALL
+SELECT '7' AS id, hab.* FROM hab
+```
+
+The attribute `id` has to be unique for each geometry, otherwise you won't be able to place the individual labels.
+
+<img src="https://github.com/user-attachments/assets/2016f73e-d8f7-4ab1-b017-6fafbd892a9f" />
+
+
 
 
 
