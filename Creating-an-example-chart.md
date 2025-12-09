@@ -212,6 +212,8 @@ Custom rule and expression for the EDMM sectors:
 
 <img src="https://github.com/user-attachments/assets/0124ff81-3a5f-4d08-8db1-0873a8eb15f4" />
 
+## Finishing the Chart
+
 The chart is almost ready, only finishing touches are left.
 
 <img src="https://github.com/user-attachments/assets/b42c7399-6a22-4730-b4f1-653c022a8c1c" />
@@ -224,6 +226,10 @@ Label for the DFA should actually cover multiple sectors. For that is recommende
 4. <img src="https://github.com/user-attachments/assets/b6872197-5311-42ed-add8-75ebf9d0457e" />
 5. <img src="https://github.com/user-attachments/assets/b254ffd2-a782-41e6-9072-0c18ed67605a" />
 6. <img src="https://github.com/user-attachments/assets/3264cf71-3b31-44c9-8bd1-1850db9af74f" />
+
+Don't forget to lock the layers now:
+
+<img src="https://github.com/user-attachments/assets/7e24db06-d0f3-43af-b8fa-ac1c58019654" />
 
 ## Export
 
